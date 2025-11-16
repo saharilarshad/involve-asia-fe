@@ -1,0 +1,207 @@
+{
+  "responseCode": 200,
+  "responseMessage": "Success",
+  "responseObject": {
+    "data": [
+      {
+        "name": "bulbasaur",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "height": 7,
+        "weight": 69
+      },
+      {
+        "name": "ivysaur",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "height": 10,
+        "weight": 130
+      },
+      {
+        "name": "venusaur",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "height": 20,
+        "weight": 1000
+      },
+      {
+        "name": "charmander",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+        "types": [
+          "fire"
+        ],
+        "height": 6,
+        "weight": 85
+      },
+      {
+        "name": "charmeleon",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png",
+        "types": [
+          "fire"
+        ],
+        "height": 11,
+        "weight": 190
+      },
+      {
+        "name": "charizard",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png",
+        "types": [
+          "fire",
+          "flying"
+        ],
+        "height": 17,
+        "weight": 905
+      },
+      {
+        "name": "squirtle",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+        "types": [
+          "water"
+        ],
+        "height": 5,
+        "weight": 90
+      },
+      {
+        "name": "wartortle",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png",
+        "types": [
+          "water"
+        ],
+        "height": 10,
+        "weight": 225
+      },
+      {
+        "name": "blastoise",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
+        "types": [
+          "water"
+        ],
+        "height": 16,
+        "weight": 855
+      },
+      {
+        "name": "caterpie",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10.png",
+        "types": [
+          "bug"
+        ],
+        "height": 3,
+        "weight": 29
+      },
+      {
+        "name": "metapod",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/11.png",
+        "types": [
+          "bug"
+        ],
+        "height": 7,
+        "weight": 99
+      },
+      {
+        "name": "butterfree",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "height": 11,
+        "weight": 320
+      },
+      {
+        "name": "weedle",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/13.png",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "height": 3,
+        "weight": 32
+      },
+      {
+        "name": "kakuna",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/14.png",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "height": 6,
+        "weight": 100
+      },
+      {
+        "name": "beedrill",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/15.png",
+        "types": [
+          "bug",
+          "poison"
+        ],
+        "height": 10,
+        "weight": 295
+      },
+      {
+        "name": "pidgey",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/16.png",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "height": 3,
+        "weight": 18
+      },
+      {
+        "name": "pidgeotto",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/17.png",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "height": 11,
+        "weight": 300
+      },
+      {
+        "name": "pidgeot",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/18.png",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "height": 15,
+        "weight": 395
+      },
+      {
+        "name": "rattata",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/19.png",
+        "types": [
+          "normal"
+        ],
+        "height": 3,
+        "weight": 35
+      },
+      {
+        "name": "raticate",
+        "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png",
+        "types": [
+          "normal"
+        ],
+        "height": 7,
+        "weight": 185
+      }
+    ],
+    "pagination": {
+      "total": 1328,
+      "page": 1,
+      "limit": 20,
+      "totalPages": 67,
+      "hasMore": true,
+      "nextPage": 2
+    }
+  }
+}
